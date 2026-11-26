@@ -34,3 +34,9 @@
 [submodule "packages/basesections-migration"]
 	path = packages/basesections-migration
 	url = git@github.com:FAIRmat-NFDI/basesections-migration.git
+[submodule "packages/nomad-solubility-plugin"]
+	path = packages/nomad-solubility-plugin
+	url = git@github.com:ka-sarthak/nomad-solubility-plugin.git
+[submodule "packages/nomad-UIBK-plugin"]
+	path = packages/nomad-UIBK-plugin
+	url = git@github.com:Thin-Layers-Technology-Innsbruck/nomad-UIBK-plugin.git
